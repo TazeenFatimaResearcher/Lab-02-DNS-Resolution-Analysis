@@ -1,0 +1,29 @@
+LAB 02: DNS RESOLUTION ANALYSIS
+
+Operating System: Windows 11
+Tool: Command Prompt
+Utility: nslookup
+
+1. Basic DNS lookup:
+
+nslookup example.com
+
+2. Find IPv4 address (A record):
+
+nslookup -type=A example.com
+
+3. Find mail server (MX record):
+
+nslookup -type=MX example.com
+
+4. Find name servers (NS record):
+
+nslookup -type=NS example.com
+
+5. Find IPv6 address (AAAA record):
+
+nslookup -type=AAAA example.com
+
+Note:
+All commands perform DNS queries.
+Results may vary depending on DNS configuration and server responses.
