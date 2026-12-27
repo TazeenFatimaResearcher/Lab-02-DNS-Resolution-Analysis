@@ -71,7 +71,7 @@ Record the observed results from the practical exercises here.
 
 ## 7. Screenshots
 
-Add your original screenshots in the screenshots directory.
+Screenshots Added
 
 - Basic DNS lookup
 - A record lookup
